@@ -3,7 +3,7 @@
 This project demonstrates deploying a highly available and scalable web application on AWS using EC2, Application Load Balancer, Auto Scaling Group, and CloudWatch.
 
 ## Architecture
-![Architecture Diagram](architecture.png)
+![Architecture Diagram](Architecture-Daigram.png)
 
 ## AWS Services Used
 - EC2
